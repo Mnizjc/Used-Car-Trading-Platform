@@ -1,0 +1,1450 @@
+[
+{
+  "model": "car_trading.promotion",
+  "pk": 1,
+  "fields": {
+    "name": "新人优惠",
+    "status": "ACTIVE",
+    "start_at": "2026-03-26T03:21:42.216Z",
+    "end_at": "2027-03-26T03:21:42.216Z",
+    "discount_type": "PERCENT",
+    "discount_value": "10.00",
+    "min_price": null,
+    "max_price": null,
+    "max_discount": null,
+    "required_vehicle_tag": "新能源",
+    "priority": 10,
+    "created_at": "2026-03-26T03:21:42.216Z"
+  }
+},
+{
+  "model": "car_trading.promotion",
+  "pk": 2,
+  "fields": {
+    "name": "新春活动",
+    "status": "ACTIVE",
+    "start_at": null,
+    "end_at": null,
+    "discount_type": "PERCENT",
+    "discount_value": "5.00",
+    "min_price": null,
+    "max_price": null,
+    "max_discount": "1000.00",
+    "required_vehicle_tag": null,
+    "priority": 0,
+    "created_at": "2026-03-26T05:35:45.937Z"
+  }
+},
+{
+  "model": "car_trading.contract",
+  "pk": 1,
+  "fields": {
+    "status": "GENERATED",
+    "transaction": 4,
+    "created_at": "2026-03-26T06:00:37.136Z",
+    "contract_title": "二手车交易合同（2020款宝马3系）",
+    "contract_meta": {
+      "vehicle_id": 2,
+      "user_id": 3,
+      "merchant_id": 2,
+      "promotion": {
+        "id": 2,
+        "name": "新春活动"
+      }
+    }
+  }
+},
+{
+  "model": "car_trading.contract",
+  "pk": 2,
+  "fields": {
+    "status": "GENERATED",
+    "transaction": 5,
+    "created_at": "2026-03-26T06:19:16.051Z",
+    "contract_title": "二手车交易合同（2023特斯拉modely）",
+    "contract_meta": {
+      "vehicle_id": 3,
+      "user_id": 3,
+      "merchant_id": 2,
+      "promotion": {
+        "id": 2,
+        "name": "新春活动"
+      }
+    }
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "profile"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "vehicle"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "vehicleverification"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "promotion"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "favorite"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "transaction"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "contract"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "consultation"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "apisessiontoken"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "browsinghistory"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "car_trading",
+    "model": "address"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "gbe1d8vrmwd27afk8txaw6d6la87l1jg",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSEw5pcyvc-AdlkITiKQjF1FuXtsyUXSvpl5bxZgW0vYelrCTOzKJLv8bgjxmeoB6AH13nhsdV1m5IfCT9r51Ci9bqf7d1Cgl70GZSIM2Ug1DjkDaelHoRBJohBagLTkLFJGTB5JOOvAw26AIbRJR_b5AvTKOKQ:1w5d3B:_B6KN8WREzJXVEEIOZhjAjnE0oJmyeMj0hPH1hi_tbo",
+    "expire_date": "2026-04-09T05:14:33.484Z"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add profile",
+    "content_type": [
+      "car_trading",
+      "profile"
+    ],
+    "codename": "add_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change profile",
+    "content_type": [
+      "car_trading",
+      "profile"
+    ],
+    "codename": "change_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete profile",
+    "content_type": [
+      "car_trading",
+      "profile"
+    ],
+    "codename": "delete_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view profile",
+    "content_type": [
+      "car_trading",
+      "profile"
+    ],
+    "codename": "view_profile"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add vehicle",
+    "content_type": [
+      "car_trading",
+      "vehicle"
+    ],
+    "codename": "add_vehicle"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change vehicle",
+    "content_type": [
+      "car_trading",
+      "vehicle"
+    ],
+    "codename": "change_vehicle"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete vehicle",
+    "content_type": [
+      "car_trading",
+      "vehicle"
+    ],
+    "codename": "delete_vehicle"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view vehicle",
+    "content_type": [
+      "car_trading",
+      "vehicle"
+    ],
+    "codename": "view_vehicle"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add vehicle verification",
+    "content_type": [
+      "car_trading",
+      "vehicleverification"
+    ],
+    "codename": "add_vehicleverification"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change vehicle verification",
+    "content_type": [
+      "car_trading",
+      "vehicleverification"
+    ],
+    "codename": "change_vehicleverification"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete vehicle verification",
+    "content_type": [
+      "car_trading",
+      "vehicleverification"
+    ],
+    "codename": "delete_vehicleverification"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view vehicle verification",
+    "content_type": [
+      "car_trading",
+      "vehicleverification"
+    ],
+    "codename": "view_vehicleverification"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add promotion",
+    "content_type": [
+      "car_trading",
+      "promotion"
+    ],
+    "codename": "add_promotion"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change promotion",
+    "content_type": [
+      "car_trading",
+      "promotion"
+    ],
+    "codename": "change_promotion"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete promotion",
+    "content_type": [
+      "car_trading",
+      "promotion"
+    ],
+    "codename": "delete_promotion"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view promotion",
+    "content_type": [
+      "car_trading",
+      "promotion"
+    ],
+    "codename": "view_promotion"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add favorite",
+    "content_type": [
+      "car_trading",
+      "favorite"
+    ],
+    "codename": "add_favorite"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change favorite",
+    "content_type": [
+      "car_trading",
+      "favorite"
+    ],
+    "codename": "change_favorite"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete favorite",
+    "content_type": [
+      "car_trading",
+      "favorite"
+    ],
+    "codename": "delete_favorite"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view favorite",
+    "content_type": [
+      "car_trading",
+      "favorite"
+    ],
+    "codename": "view_favorite"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add transaction",
+    "content_type": [
+      "car_trading",
+      "transaction"
+    ],
+    "codename": "add_transaction"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change transaction",
+    "content_type": [
+      "car_trading",
+      "transaction"
+    ],
+    "codename": "change_transaction"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete transaction",
+    "content_type": [
+      "car_trading",
+      "transaction"
+    ],
+    "codename": "delete_transaction"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view transaction",
+    "content_type": [
+      "car_trading",
+      "transaction"
+    ],
+    "codename": "view_transaction"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add contract",
+    "content_type": [
+      "car_trading",
+      "contract"
+    ],
+    "codename": "add_contract"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change contract",
+    "content_type": [
+      "car_trading",
+      "contract"
+    ],
+    "codename": "change_contract"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete contract",
+    "content_type": [
+      "car_trading",
+      "contract"
+    ],
+    "codename": "delete_contract"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view contract",
+    "content_type": [
+      "car_trading",
+      "contract"
+    ],
+    "codename": "view_contract"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add consultation",
+    "content_type": [
+      "car_trading",
+      "consultation"
+    ],
+    "codename": "add_consultation"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change consultation",
+    "content_type": [
+      "car_trading",
+      "consultation"
+    ],
+    "codename": "change_consultation"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete consultation",
+    "content_type": [
+      "car_trading",
+      "consultation"
+    ],
+    "codename": "delete_consultation"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view consultation",
+    "content_type": [
+      "car_trading",
+      "consultation"
+    ],
+    "codename": "view_consultation"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add api session token",
+    "content_type": [
+      "car_trading",
+      "apisessiontoken"
+    ],
+    "codename": "add_apisessiontoken"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change api session token",
+    "content_type": [
+      "car_trading",
+      "apisessiontoken"
+    ],
+    "codename": "change_apisessiontoken"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete api session token",
+    "content_type": [
+      "car_trading",
+      "apisessiontoken"
+    ],
+    "codename": "delete_apisessiontoken"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view api session token",
+    "content_type": [
+      "car_trading",
+      "apisessiontoken"
+    ],
+    "codename": "view_apisessiontoken"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add browsing history",
+    "content_type": [
+      "car_trading",
+      "browsinghistory"
+    ],
+    "codename": "add_browsinghistory"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change browsing history",
+    "content_type": [
+      "car_trading",
+      "browsinghistory"
+    ],
+    "codename": "change_browsinghistory"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete browsing history",
+    "content_type": [
+      "car_trading",
+      "browsinghistory"
+    ],
+    "codename": "delete_browsinghistory"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view browsing history",
+    "content_type": [
+      "car_trading",
+      "browsinghistory"
+    ],
+    "codename": "view_browsinghistory"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add address",
+    "content_type": [
+      "car_trading",
+      "address"
+    ],
+    "codename": "add_address"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change address",
+    "content_type": [
+      "car_trading",
+      "address"
+    ],
+    "codename": "change_address"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete address",
+    "content_type": [
+      "car_trading",
+      "address"
+    ],
+    "codename": "delete_address"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view address",
+    "content_type": [
+      "car_trading",
+      "address"
+    ],
+    "codename": "view_address"
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$Tx4JDALefcHPrp9H6VStet$xQ1Y8QfcgSMdylsia6EqLG5kWyytrfRTDW1jHBuVRTs=",
+    "last_login": "2026-03-26T05:14:33.479Z",
+    "is_superuser": false,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-26T03:21:40.743Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$svl4dUzv4iesw2eNjOCFjY$ajjskCfJFseNE2bPNDTozg4hzRLQKQH1+vbEVy7JlyM=",
+    "last_login": "2026-03-26T05:05:51.011Z",
+    "is_superuser": false,
+    "username": "merchant",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-26T03:21:41.259Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$ab8PNm6HjCZe3ZPgIrbrai$XKHaoV3lXJtfRLMJwhFV5DL8CFzqtgRet8VzY7/FySk=",
+    "last_login": "2026-03-26T05:07:25.300Z",
+    "is_superuser": false,
+    "username": "1",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-26T03:21:41.773Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "car_trading.profile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "role": "ADMIN",
+    "phone": "",
+    "created_at": "2026-03-26T03:21:42.214Z"
+  }
+},
+{
+  "model": "car_trading.profile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "merchant"
+    ],
+    "role": "MERCHANT",
+    "phone": "",
+    "created_at": "2026-03-26T03:21:42.215Z"
+  }
+},
+{
+  "model": "car_trading.profile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "role": "USER",
+    "phone": "1",
+    "created_at": "2026-03-26T03:21:42.215Z"
+  }
+},
+{
+  "model": "car_trading.vehicle",
+  "pk": 1,
+  "fields": {
+    "merchant": [
+      "merchant"
+    ],
+    "title": "2019款 本田雅阁 2.0L",
+    "model_name": "Accord",
+    "vehicle_type": "",
+    "price": "88000.00",
+    "mileage_km": 65000,
+    "transfer_count": 2,
+    "description": "车况良好，手续齐全。支持平台交易流程。",
+    "vehicle_images": [],
+    "vehicle_tags": [
+      "新能源",
+      "精品车"
+    ],
+    "status": "APPROVED",
+    "trade_quota_total": 5,
+    "trade_quota_remaining": 5,
+    "active_trade_transaction_id": null,
+    "created_at": "2026-03-26T03:21:42.217Z",
+    "updated_at": "2026-03-26T03:21:42.217Z"
+  }
+},
+{
+  "model": "car_trading.vehicle",
+  "pk": 2,
+  "fields": {
+    "merchant": [
+      "merchant"
+    ],
+    "title": "2020款宝马3系",
+    "model_name": "",
+    "vehicle_type": "",
+    "price": "111111.00",
+    "mileage_km": 10000,
+    "transfer_count": 1,
+    "description": "",
+    "vehicle_images": [],
+    "vehicle_tags": [],
+    "status": "OFFLINE",
+    "trade_quota_total": 10,
+    "trade_quota_remaining": 9,
+    "active_trade_transaction_id": null,
+    "created_at": "2026-03-26T05:34:14.261Z",
+    "updated_at": "2026-03-26T05:34:14.261Z"
+  }
+},
+{
+  "model": "car_trading.vehicle",
+  "pk": 3,
+  "fields": {
+    "merchant": [
+      "merchant"
+    ],
+    "title": "2023特斯拉modely",
+    "model_name": "",
+    "vehicle_type": "",
+    "price": "80000.00",
+    "mileage_km": 100,
+    "transfer_count": 1,
+    "description": "",
+    "vehicle_images": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAABCAYAAAC7f3xaAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAySURBVBhXY9y1deN/BiTAyMgIZ////x+Fjy6OTDMw/GdgYEBVCxHHNAemBybPwMDAAAD+ohwbW/CwtwAAAABJRU5ErkJggg=="
+    ],
+    "vehicle_tags": [],
+    "status": "APPROVED",
+    "trade_quota_total": 1,
+    "trade_quota_remaining": 0,
+    "active_trade_transaction_id": null,
+    "created_at": "2026-03-26T06:18:34.940Z",
+    "updated_at": "2026-03-26T06:18:34.940Z"
+  }
+},
+{
+  "model": "car_trading.vehicle",
+  "pk": 4,
+  "fields": {
+    "merchant": [
+      "merchant"
+    ],
+    "title": "测试",
+    "model_name": "",
+    "vehicle_type": "跑车",
+    "price": "1000.00",
+    "mileage_km": 1000000,
+    "transfer_count": 100,
+    "description": "测试",
+    "vehicle_images": [],
+    "vehicle_tags": [],
+    "status": "APPROVED",
+    "trade_quota_total": 1,
+    "trade_quota_remaining": 1,
+    "active_trade_transaction_id": null,
+    "created_at": "2026-03-26T06:32:49.760Z",
+    "updated_at": "2026-03-26T06:32:49.760Z"
+  }
+},
+{
+  "model": "car_trading.vehicleverification",
+  "pk": 1,
+  "fields": {
+    "vehicle": 2,
+    "status": "UNDER_REVIEW",
+    "overall_score": null,
+    "report_meta": {
+      "raw": 1
+    },
+    "submitted_at": "2026-03-26T05:50:39.630Z",
+    "audited_at": null,
+    "auditor": null
+  }
+},
+{
+  "model": "car_trading.vehicleverification",
+  "pk": 2,
+  "fields": {
+    "vehicle": 2,
+    "status": "UNDER_REVIEW",
+    "overall_score": null,
+    "report_meta": {
+      "images": [
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAABCAYAAAC7f3xaAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAySURBVBhXY9y1deN/BiTAyMgIZ////x+Fjy6OTDMw/GdgYEBVCxHHNAemBybPwMDAAAD+ohwbW/CwtwAAAABJRU5ErkJggg=="
+      ],
+      "note": ""
+    },
+    "submitted_at": "2026-03-26T06:02:36.270Z",
+    "audited_at": null,
+    "auditor": null
+  }
+},
+{
+  "model": "car_trading.favorite",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "vehicle": 1,
+    "created_at": "2026-03-26T03:51:16.855Z"
+  }
+},
+{
+  "model": "car_trading.favorite",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "vehicle": 2,
+    "created_at": "2026-03-26T05:44:25.261Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 1,
+    "status": "CANCELED_BY_USER",
+    "requested_at": "2026-03-26T03:51:26.993Z",
+    "expires_at": "2026-03-26T15:51:26.993Z",
+    "responded_at": "2026-03-26T03:51:33.028Z",
+    "reject_reason": "",
+    "paid_at": null,
+    "payment_no": "",
+    "delivered_at": null,
+    "vehicle_price_snapshot": "0.00",
+    "discount_amount": "0.00",
+    "payable_amount": "0.00",
+    "promotion_name": "",
+    "created_at": "2026-03-26T03:51:26.996Z",
+    "updated_at": "2026-03-26T03:51:26.996Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 2,
+    "status": "CANCELED_BY_USER",
+    "requested_at": "2026-03-26T05:35:58.829Z",
+    "expires_at": "2026-03-26T17:35:58.829Z",
+    "responded_at": "2026-03-26T05:36:17.773Z",
+    "reject_reason": "",
+    "paid_at": null,
+    "payment_no": "",
+    "delivered_at": null,
+    "vehicle_price_snapshot": "0.00",
+    "discount_amount": "0.00",
+    "payable_amount": "0.00",
+    "promotion_name": "",
+    "created_at": "2026-03-26T05:35:58.831Z",
+    "updated_at": "2026-03-26T05:35:58.832Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 1,
+    "status": "CANCELED_BY_USER",
+    "requested_at": "2026-03-26T05:36:03.845Z",
+    "expires_at": "2026-03-26T17:36:03.845Z",
+    "responded_at": "2026-03-26T05:36:06.517Z",
+    "reject_reason": "",
+    "paid_at": null,
+    "payment_no": "",
+    "delivered_at": null,
+    "vehicle_price_snapshot": "0.00",
+    "discount_amount": "0.00",
+    "payable_amount": "0.00",
+    "promotion_name": "",
+    "created_at": "2026-03-26T05:36:03.848Z",
+    "updated_at": "2026-03-26T05:36:03.849Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 2,
+    "status": "COMPLETED",
+    "requested_at": "2026-03-26T06:00:21.140Z",
+    "expires_at": "2026-03-26T18:00:21.140Z",
+    "responded_at": "2026-03-26T06:00:37.129Z",
+    "reject_reason": "",
+    "paid_at": "2026-03-26T06:00:55.236Z",
+    "payment_no": "SIM-4-1774504855",
+    "delivered_at": "2026-03-26T06:01:31.735Z",
+    "vehicle_price_snapshot": "111111.00",
+    "discount_amount": "1000.00",
+    "payable_amount": "110111.00",
+    "promotion_name": "新春活动",
+    "created_at": "2026-03-26T06:00:21.141Z",
+    "updated_at": "2026-03-26T06:00:21.142Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 3,
+    "status": "COMPLETED",
+    "requested_at": "2026-03-26T06:19:07.205Z",
+    "expires_at": "2026-03-26T18:19:07.205Z",
+    "responded_at": "2026-03-26T06:19:16.046Z",
+    "reject_reason": "",
+    "paid_at": "2026-03-26T06:19:19.981Z",
+    "payment_no": "SIM-5-1774505959",
+    "delivered_at": "2026-03-26T06:19:22.927Z",
+    "vehicle_price_snapshot": "80000.00",
+    "discount_amount": "1000.00",
+    "payable_amount": "79000.00",
+    "promotion_name": "新春活动",
+    "created_at": "2026-03-26T06:19:07.207Z",
+    "updated_at": "2026-03-26T06:19:07.208Z"
+  }
+},
+{
+  "model": "car_trading.transaction",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "merchant": [
+      "merchant"
+    ],
+    "vehicle": 2,
+    "status": "CANCELED_BY_USER",
+    "requested_at": "2026-03-26T06:22:19.437Z",
+    "expires_at": "2026-03-26T18:22:19.437Z",
+    "responded_at": "2026-03-26T06:22:21.433Z",
+    "reject_reason": "",
+    "paid_at": null,
+    "payment_no": "",
+    "delivered_at": null,
+    "vehicle_price_snapshot": "0.00",
+    "discount_amount": "0.00",
+    "payable_amount": "0.00",
+    "promotion_name": "",
+    "created_at": "2026-03-26T06:22:19.440Z",
+    "updated_at": "2026-03-26T06:22:19.440Z"
+  }
+},
+{
+  "model": "car_trading.browsinghistory",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "vehicle": 2,
+    "visited_at": "2026-03-26T05:36:19.047Z"
+  }
+},
+{
+  "model": "car_trading.browsinghistory",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "vehicle": 2,
+    "visited_at": "2026-03-26T06:02:49.987Z"
+  }
+},
+{
+  "model": "car_trading.browsinghistory",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "merchant"
+    ],
+    "vehicle": 2,
+    "visited_at": "2026-03-26T06:03:37.608Z"
+  }
+},
+{
+  "model": "car_trading.browsinghistory",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "vehicle": 3,
+    "visited_at": "2026-03-26T06:19:01.420Z"
+  }
+},
+{
+  "model": "car_trading.browsinghistory",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "vehicle": 4,
+    "visited_at": "2026-03-26T06:33:46.254Z"
+  }
+},
+{
+  "model": "car_trading.apisessiontoken",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "admin"
+    ],
+    "token": "d2c8b99d1807bde4f6c81d90a29e53cb2a6927609c3c6dba",
+    "created_at": "2026-03-26T05:29:34.888Z",
+    "expires_at": "2026-04-02T05:29:34.888Z",
+    "revoked_at": null
+  }
+},
+{
+  "model": "car_trading.apisessiontoken",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "1"
+    ],
+    "token": "b8ac180205a8825dec16067f569a1ddcf862abdec127368a",
+    "created_at": "2026-03-26T05:30:02.378Z",
+    "expires_at": "2026-04-02T05:30:02.378Z",
+    "revoked_at": null
+  }
+},
+{
+  "model": "car_trading.apisessiontoken",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "merchant"
+    ],
+    "token": "3da0b1992b88d3d21b57ecb80a6a20d434dd412568c5ef66",
+    "created_at": "2026-03-26T05:30:47.948Z",
+    "expires_at": "2026-04-02T05:30:47.948Z",
+    "revoked_at": null
+  }
+}
+]

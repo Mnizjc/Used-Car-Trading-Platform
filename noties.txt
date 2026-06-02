@@ -1,0 +1,46 @@
+你找刚才的文件夹吗 这个不是吧 那你等下 ok 你cd到这个文件 cd 到你保存这个文件的路径 就这个 usedcartrading 等会 安装依赖 这要没毛病吧哥  执行npm install 这个执行了你没python吗 有啊
+
+哥这个数据库配置在哪 我把地址改了 数据库地址不是localhost navicat 连接了吗
+ 嗯 直接新建一个数据库 找到那个sql执行就行了  数据库可以了 我现在给你安装那个推荐的大模型 
+
+等会哥我整个虚拟环境
+
+你打开游览器搜索https://pytorch.org/ 这个窗口别关 得跑10分钟 行 把这个报错复制一下
+
+哥这个是数据库没连上 因为我这数据库不在localhost 那我改一下 
+
+
+ 数据库在 192.168.1.6:3306 
+
+
+
+settings.py 找这个文件 
+
+是这样吧  可以了 现在等那个模型装好之后这边就随着改变了 
+好的哥
+
+这个时间很慢 你这网挺快的奥 网线直连的
+
+
+
+admin / admin123
+merchant / merchant123
+buyer / buyer123
+这三个是3个账号的密码啥的 ok
+
+
+这个跑完之后你看这里没变化的话执行python manage.py train_recommender --epochs 1
+
+每次执行的时候 cd E:\ershouchejiaoyi\backend 后端  python manage.py runserver
+前端 cd E:\ershouchejiaoyi\frontend
+npm run dev
+你还用新的电脑测试吗 ？啥意思 使用别的电脑部署 暂时不用了吧
+新电脑执行的话 cd E:\ershouchejiaoyi\backend
+python -m pip install -r requirements.txt
+
+cd E:\ershouchejiaoyi\frontend
+npm install 先执行这连个 再执行上面的 
+
+
+
+可以了 还有别的问题吗 那我后面有问题能找你吗 包售后 你直接联系我就行 在你毕业之前有问题都可以 好的哥谢谢哥  ok断了奥 ok

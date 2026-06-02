@@ -1,0 +1,90 @@
+<template>
+  <div style="max-width:980px;">
+    <h2 style="margin-bottom:12px;">管理员车辆审核</h2>
+    <div v-if="error" style="color:#c00;margin-bottom:12px;">{{ error }}</div>
+
+    <div v-if="loading">加载中...</div>
+    <div v-else>
+      <div style="margin-bottom:12px;color:#666;font-size:13px;">
+        说明：只要点击“通过审核”，车辆就会进入用户可搜索的状态（APPROVED）。
+      </div>
+
+      <table style="width:100%;border-collapse:collapse;">
+        <thead>
+          <tr>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">ID</th>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">标题</th>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">商家</th>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">价格</th>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">状态</th>
+            <th style="border-bottom:1px solid #eee;text-align:left;padding:8px;">操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="v in items" :key="v.id">
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">{{ v.id }}</td>
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">{{ v.title }}</td>
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">{{ v.merchant_username }}</td>
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">{{ v.price }}</td>
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">{{ v.status }}</td>
+            <td style="border-bottom:1px solid #f3f3f3;padding:8px;">
+              <button v-if="v.status !== 'APPROVED'" style="padding:6px 10px;margin-right:8px;" @click="approve(v.id)">
+                通过审核
+              </button>
+              <button style="padding:6px 10px;" @click="offline(v.id)" :disabled="v.status==='OFFLINE'">
+                下架
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div v-if="items.length===0" style="margin-top:12px;color:#666;">暂无车辆</div>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { onMounted, ref } from "vue";
+import { adminListVehicles, adminApproveVehicle, adminOfflineVehicle } from "../api";
+
+const loading = ref(false);
+const error = ref("");
+const items = ref([]);
+
+async function load() {
+  error.value = "";
+  loading.value = true;
+  try {
+    const data = await adminListVehicles();
+    items.value = data.items || [];
+  } catch (e) {
+    error.value = e?.response?.data?.error || e.message || "加载失败";
+  } finally {
+    loading.value = false;
+  }
+}
+
+async function approve(id) {
+  error.value = "";
+  try {
+    await adminApproveVehicle(id);
+    await load();
+  } catch (e) {
+    error.value = e?.response?.data?.error || e.message || "审核失败";
+  }
+}
+
+async function offline(id) {
+  error.value = "";
+  try {
+    await adminOfflineVehicle(id);
+    await load();
+  } catch (e) {
+    error.value = e?.response?.data?.error || e.message || "下架失败";
+  }
+}
+
+onMounted(load);
+</script>
+
